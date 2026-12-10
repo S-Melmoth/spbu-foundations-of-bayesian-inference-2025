@@ -1,0 +1,14 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local data and generated files
+archive/
+data/
+dataset/
+datasets/
+*.csv
+*.pkl
+*.pickle
